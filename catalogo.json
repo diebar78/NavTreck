@@ -2,14 +2,14 @@
   "formato": 1,
   "aggiornato": "2026-12-09",
   "app": {
-    "versionCode": 69,
-    "versionName": "0.15.0",
+    "versionCode": 70,
+    "versionName": "0.15.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk",
       "https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk"
     ],
-    "novita": "Pacchetto regionale Sicilia: schede dei percorsi immediate e senza rete, sentieri senza attese, elementi del territorio sulla mappa (pareti, linee elettriche, guadi, muretti a secco…), quote TINITALY a 30 m."
+    "novita": "Muri disegnati come in OpenTopoMap (linea con trattini); dentini delle pareti rocciose più piccoli e fitti."
   },
   "pacchetti": [
     {
