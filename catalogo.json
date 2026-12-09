@@ -1,0 +1,31 @@
+{
+  "formato": 1,
+  "aggiornato": "2026-12-09",
+  "app": {
+    "versionCode": 67,
+    "versionName": "0.13.2",
+    "minSdk": 26,
+    "url": [
+      "https://github.com/diebar78/NavTreck/releases/latest/download/NavTreck.apk",
+      "https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk"
+    ],
+    "novita": "Elementi del territorio al tocco (fiumi, sentieri, pareti, linee elettriche, guadi…); centraggio della posizione corretto."
+  },
+  "pacchetti": [
+    {
+      "id": "curve-sicilia-tinitaly-10m",
+      "tipo": "curve",
+      "nome": "Curve di livello – Sicilia e isole minori",
+      "descrizione": "Equidistanza 10 m (zoom 13–14), 20 m (zoom 12), da TINITALY 1.1 © INGV (CC BY 4.0)",
+      "versione": 2,
+      "file": "Sicilia_TINITALY_10m_v2.mbtiles",
+      "byte": 104488960,
+      "sha256": "52e8e2eef23cdffbd182eae303b0cc617310b82221cbe3bd2308ad1f6c53bc3b",
+      "bounds": [11.85, 35.45, 15.7, 38.85],
+      "url": [
+        "https://github.com/diebar78/NavTreck/releases/download/dati/Sicilia_TINITALY_10m_v2.mbtiles",
+        "https://www.siciliafotografica.it/web/NavTrek/dati/Sicilia_TINITALY_10m_v2.mbtiles"
+      ]
+    }
+  ]
+}
