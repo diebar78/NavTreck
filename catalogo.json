@@ -2,14 +2,14 @@
   "formato": 1,
   "aggiornato": "2026-12-09",
   "app": {
-    "versionCode": 70,
-    "versionName": "0.15.1",
+    "versionCode": 71,
+    "versionName": "0.15.2",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk",
       "https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk"
     ],
-    "novita": "Muri disegnati come in OpenTopoMap (linea con trattini); dentini delle pareti rocciose più piccoli e fitti."
+    "novita": "Edifici dei centri storici che non coprono più le strade; mirino con direzione e distanza su ogni punto di arrivo; trattini dei muretti un po' più corti."
   },
   "pacchetti": [
     {
