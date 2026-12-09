@@ -2,14 +2,14 @@
   "formato": 1,
   "aggiornato": "2026-12-09",
   "app": {
-    "versionCode": 67,
-    "versionName": "0.13.2",
+    "versionCode": 68,
+    "versionName": "0.14.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk",
       "https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk"
     ],
-    "novita": "Elementi del territorio al tocco (fiumi, sentieri, pareti, linee elettriche, guadi…); centraggio della posizione corretto."
+    "novita": "Nuova pagina «Condividi e aggiorna NavTreck» (menu ≡): QR e link per far scaricare l'app agli amici, copia, WhatsApp, invio del file senza Internet; aggiornamenti dall'app; scaricamento dei pacchetti di curve di livello con ripresa."
   },
   "pacchetti": [
     {
