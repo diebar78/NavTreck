@@ -1,0 +1,66 @@
+# Estrae da OpenStreetMap (Geofabrik, «isole») i dati della Sicilia usati dal pacchetto regionale di NavTreck:
+# percorsi escursionistici e ciclabili con le loro vie, ed elementi del territorio (pareti, linee elettriche,
+# guadi, muri, condotte…). I file grezzi vanno nel ramo «grezzi»; il pacchetto finale si costruisce a parte.
+# Dati © OpenStreetMap contributors, licenza ODbL.
+name: Estrai dati Sicilia
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 2 * *"          # ogni mese, il giorno 2 alle 03:17 UTC
+  push:
+    branches: [main]
+    paths: [".github/workflows/estrai-sicilia.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  estrai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Strumenti
+        run: sudo apt-get update -q && sudo apt-get install -y -q osmium-tool
+
+      - name: Scarica l'estratto delle isole (Geofabrik)
+        run: |
+          curl -fsSL -o isole.osm.pbf https://download.geofabrik.de/europe/italy/isole-latest.osm.pbf
+          ls -l isole.osm.pbf
+
+      - name: Ritaglia la Sicilia e le isole minori
+        run: |
+          osmium extract -b 11.80,35.40,15.75,38.90 --strategy=smart isole.osm.pbf -o sicilia.osm.pbf
+          ls -l sicilia.osm.pbf
+
+      - name: Filtra percorsi ed elementi del territorio
+        run: |
+          mkdir -p out
+          # percorsi con le vie e i nodi che li compongono (oggetti referenziati inclusi)
+          osmium tags-filter sicilia.osm.pbf r/route=hiking,foot,bicycle,mtb -o out/percorsi.osm.pbf
+          # elementi del territorio
+          osmium tags-filter sicilia.osm.pbf \
+            w/natural=cliff,ridge,arete,earth_bank,gorge \
+            w/power=line,minor_line,cable n/power=tower \
+            w/railway=abandoned,disused,preserved \
+            nw/ford \
+            w/barrier=wall,retaining_wall,fence,city_wall \
+            w/man_made=pipeline,embankment,dyke,dam,weir \
+            n/natural=saddle,sinkhole n/waterway=dam,weir \
+            -o out/terreno.osm.pbf
+          osmium fileinfo -e out/percorsi.osm.pbf | grep -E "Number of (nodes|ways|relations)" | tee out/conteggi.txt
+          osmium fileinfo -e out/terreno.osm.pbf | grep -E "Number of (nodes|ways|relations)" | tee -a out/conteggi.txt
+          date -u +%Y-%m-%dT%H:%MZ > out/estratto.txt
+          ls -l out
+
+      - name: Pubblica nel ramo «grezzi»
+        run: |
+          cd out
+          printf '%s\n' "Dati grezzi per il pacchetto regionale «Sicilia» di NavTreck, estratti da OpenStreetMap (Geofabrik)." \
+            "© OpenStreetMap contributors, licenza ODbL 1.0 (https://opendatacommons.org/licenses/odbl/)." > LEGGIMI.md
+          git init -q -b grezzi
+          git config user.name "NavTreck (estrazione automatica)"
+          git config user.email "diebar78@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Estrazione OpenStreetMap Sicilia $(cat estratto.txt)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" grezzi
