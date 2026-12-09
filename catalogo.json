@@ -2,14 +2,14 @@
   "formato": 1,
   "aggiornato": "2026-12-09",
   "app": {
-    "versionCode": 68,
-    "versionName": "0.14.0",
+    "versionCode": 69,
+    "versionName": "0.15.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk",
       "https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk"
     ],
-    "novita": "Nuova pagina «Condividi e aggiorna NavTreck» (menu ≡): QR e link per far scaricare l'app agli amici, copia, WhatsApp, invio del file senza Internet; aggiornamenti dall'app; scaricamento dei pacchetti di curve di livello con ripresa."
+    "novita": "Pacchetto regionale Sicilia: schede dei percorsi immediate e senza rete, sentieri senza attese, elementi del territorio sulla mappa (pareti, linee elettriche, guadi, muretti a secco…), quote TINITALY a 30 m."
   },
   "pacchetti": [
     {
@@ -36,6 +36,29 @@
         "byte": 97955647
       },
       "nota": "Gli url puntano allo zip (limite di 100 MB per file di GitHub); sha256 e byte si riferiscono al file .mbtiles estratto."
+    }
+  ],
+  "regioni": [
+    {
+      "id": "regione-sicilia",
+      "tipo": "regione",
+      "nome": "Sicilia – dati NavTreck",
+      "descrizione": "Percorsi escursionistici e ciclabili con profilo, elementi del territorio e quote (≈ 30 m) di Sicilia e isole minori. © OpenStreetMap contributors (ODbL), TINITALY 1.1 © INGV (CC BY 4.0)",
+      "versione": 1,
+      "file": "Sicilia_NavTreck_v1.mbtiles",
+      "byte": 41033728,
+      "sha256": "db6613c5c093b845fbcd5ceae6a0ed37bf540608a482dd536adb704c6fa7ccaf",
+      "bounds": [
+        11.8,
+        35.4,
+        15.75,
+        38.9
+      ],
+      "dati_osm": "2026-12-09T12:24Z",
+      "url": [
+        "https://github.com/diebar78/NavTreck/raw/dati/Sicilia_NavTreck_v1.mbtiles",
+        "https://www.siciliafotografica.it/web/NavTrek/dati/Sicilia_NavTreck_v1.mbtiles"
+      ]
     }
   ]
 }

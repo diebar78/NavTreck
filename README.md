@@ -33,6 +33,7 @@ Non serve disinstallare (disinstallando si cancellano i dati: prima fai un backu
 | Pacchetto | Contenuto | Dimensione |
 |---|---|---|
 | [Curve di livello – Sicilia e isole minori](https://github.com/diebar78/NavTreck/raw/dati/Sicilia_TINITALY_10m_v2.zip) | equidistanza 10 m (20 m a media distanza), da TINITALY 1.1 © INGV (CC BY 4.0) | 98 MB (zip; 104 MB estratto) |
+| [Sicilia – dati NavTreck](https://github.com/diebar78/NavTreck/raw/dati/Sicilia_NavTreck_v1.mbtiles) | percorsi escursionistici e ciclabili con profilo, elementi del territorio (pareti, linee elettriche, guadi, muretti a secco…), quote TINITALY a 30 m; © OpenStreetMap contributors (ODbL), TINITALY © INGV (CC BY 4.0). Dalla 0.15.0 l'app lo propone da sola quando sei in Sicilia | 41 MB |
 
 Dalla versione 0.14.0 basta toccare **Scarica** in NavTreck (menu ≡ → Condividi e aggiorna NavTreck, oppure Impostazioni): l'app scarica, verifica e installa il pacchetto, e con una connessione lenta riprende da dove si era fermata. In alternativa: scarica lo zip, estrai il file `.mbtiles` e importalo da **Impostazioni → Curve di livello → Importa**.
 Le curve compaiono sulla mappa vettoriale.
