@@ -1,15 +1,15 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-09",
+  "aggiornato": "2026-12-10",
   "app": {
-    "versionCode": 71,
-    "versionName": "0.15.2",
+    "versionCode": 72,
+    "versionName": "0.15.3",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk",
       "https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk"
     ],
-    "novita": "Edifici dei centri storici che non coprono più le strade; mirino con direzione e distanza su ogni punto di arrivo; trattini dei muretti un po' più corti."
+    "novita": "Mappa fluida anche ingrandendo dentro i paesi; chiese, negozi, bar ed edifici cliccabili con indirizzo, orari e storia da Wikipedia; menù di scelta quando sotto il dito ci sono più punti; vie pedonali evidenziate e numeri civici."
   },
   "pacchetti": [
     {
