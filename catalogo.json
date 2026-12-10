@@ -2,14 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-10",
   "app": {
-    "versionCode": 73,
-    "versionName": "0.15.4",
+    "versionCode": 74,
+    "versionName": "0.15.5",
     "minSdk": 26,
     "url": [
-      "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk",
-      "https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk"
+      "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Toccando una chiesa o un negozio si evidenzia solo quell'edificio; chiese in grigio; scheda dei luoghi con foto, storia da Wikipedia e tabella delle informazioni (dedica, fondazione, stile, diocesi…); strade ed edifici più leggibili in città."
+    "novita": "Schede dei luoghi in città subito disponibili (dati da Nominatim); POI preferiti con pagina dedicata; «Visitato» e «Preferito» anche per chiese, negozi ed edifici; contorno rosso solo per edifici pubblici e monumentali; chiese grigie anche da lontano; vie pedonali dei paesi in lilla."
   },
   "pacchetti": [
     {

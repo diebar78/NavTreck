@@ -10,8 +10,7 @@ navigazione verso un punto, condivisione della posizione in gruppo.
 
 **[⬇ Scarica l'ultima versione (NavTreck.apk)](https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk)**
 
-In alternativa: [scarica dal sito](https://www.siciliafotografica.it/web/NavTrek/app/NavTreck.apk) ·
-[versione e novità](catalogo.json)
+[Versione e novità](catalogo.json)
 
 **Far scaricare l'app a un amico:** in NavTreck, menu ≡ → **Condividi e aggiorna NavTreck**: QR da inquadrare, link da copiare o inviare su WhatsApp, oppure invio del file senza Internet.
 
