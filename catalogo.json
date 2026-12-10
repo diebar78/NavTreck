@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-10",
   "app": {
-    "versionCode": 74,
-    "versionName": "0.15.5",
+    "versionCode": 75,
+    "versionName": "0.15.6",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Schede dei luoghi in città subito disponibili (dati da Nominatim); POI preferiti con pagina dedicata; «Visitato» e «Preferito» anche per chiese, negozi ed edifici; contorno rosso solo per edifici pubblici e monumentali; chiese grigie anche da lontano; vie pedonali dei paesi in lilla."
+    "novita": "Invio di tracce e waypoint con foto a un amico con NavTreck (scheda traccia → aereo di carta; waypoint → Condividi); paesi ben visibili da lontano e nomi di città e paesi con la precedenza sulle altre scritte; tutte le vie pedonali e i vicoli in lilla, con raccordi aperti alle strade; icona sempre visibile sulle chiese."
   },
   "pacchetti": [
     {
