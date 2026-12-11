@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-11",
   "app": {
-    "versionCode": 77,
-    "versionName": "0.15.8",
+    "versionCode": 78,
+    "versionName": "0.15.9",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Il grigio delle chiese ora copre solo l'edificio della chiesa e non più l'isolato intero; torrenti intermittenti tratteggiati; controllo degli aggiornamenti più affidabile."
+    "novita": "Le chiese tornano grigie (solo l'edificio della chiesa, non l'isolato); torrenti intermittenti tratteggiati; controllo degli aggiornamenti più affidabile."
   },
   "pacchetti": [
     {
