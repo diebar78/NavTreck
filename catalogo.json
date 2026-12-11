@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-10",
+  "aggiornato": "2026-12-11",
   "app": {
-    "versionCode": 75,
-    "versionName": "0.15.6",
+    "versionCode": 76,
+    "versionName": "0.15.7",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Invio di tracce e waypoint con foto a un amico con NavTreck (scheda traccia → aereo di carta; waypoint → Condividi); paesi ben visibili da lontano e nomi di città e paesi con la precedenza sulle altre scritte; tutte le vie pedonali e i vicoli in lilla, con raccordi aperti alle strade; icona sempre visibile sulle chiese."
+    "novita": "Corretto il grigio che a volte copriva tutti gli edifici di un paese (Palazzolo, Buccheri, Ragusa); torrenti intermittenti tratteggiati; controllo degli aggiornamenti più affidabile (legge tutte le copie del catalogo e indica la fonte)."
   },
   "pacchetti": [
     {
