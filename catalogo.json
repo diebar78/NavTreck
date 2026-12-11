@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-11",
   "app": {
-    "versionCode": 76,
-    "versionName": "0.15.7",
+    "versionCode": 77,
+    "versionName": "0.15.8",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Corretto il grigio che a volte copriva tutti gli edifici di un paese (Palazzolo, Buccheri, Ragusa); torrenti intermittenti tratteggiati; controllo degli aggiornamenti più affidabile (legge tutte le copie del catalogo e indica la fonte)."
+    "novita": "Il grigio delle chiese ora copre solo l'edificio della chiesa e non più l'isolato intero; torrenti intermittenti tratteggiati; controllo degli aggiornamenti più affidabile."
   },
   "pacchetti": [
     {
