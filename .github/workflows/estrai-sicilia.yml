@@ -1,6 +1,6 @@
 # Estrae da OpenStreetMap (Geofabrik, «isole») i dati della Sicilia usati dal pacchetto regionale di NavTreck:
 # percorsi escursionistici e ciclabili con le loro vie, ed elementi del territorio (pareti, linee elettriche,
-# guadi, muri, condotte…). I file grezzi vanno nel ramo «grezzi»; il pacchetto finale si costruisce a parte.
+# guadi, muri, condotte…) ed edifici di culto. I file grezzi vanno nel ramo «grezzi»; il pacchetto finale si costruisce a parte.
 # Dati © OpenStreetMap contributors, licenza ODbL.
 name: Estrai dati Sicilia
 
@@ -48,6 +48,12 @@ jobs:
             w/man_made=pipeline,embankment,dyke,dam,weir \
             n/natural=saddle,sinkhole n/waterway=dam,weir \
             -o out/terreno.osm.pbf
+          # edifici di culto (chiese, cappelle, cattedrali…): poligoni disegnati in grigio dalla mappa di NavTreck
+          osmium tags-filter sicilia.osm.pbf \
+            nwr/amenity=place_of_worship \
+            wr/building=church,cathedral,chapel,basilica,mosque,synagogue,temple,shrine,monastery,convent \
+            -o out/culto.osm.pbf
+          osmium fileinfo -e out/culto.osm.pbf | grep -E "Number of (nodes|ways|relations)" | sed 's/^/culto: /' | tee -a out/conteggi.txt
           osmium fileinfo -e out/percorsi.osm.pbf | grep -E "Number of (nodes|ways|relations)" | tee out/conteggi.txt
           osmium fileinfo -e out/terreno.osm.pbf | grep -E "Number of (nodes|ways|relations)" | tee -a out/conteggi.txt
           date -u +%Y-%m-%dT%H:%MZ > out/estratto.txt
