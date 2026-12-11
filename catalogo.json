@@ -42,21 +42,21 @@
       "id": "regione-sicilia",
       "tipo": "regione",
       "nome": "Sicilia – dati NavTreck",
-      "descrizione": "Percorsi escursionistici e ciclabili con profilo, elementi del territorio e quote (≈ 30 m) di Sicilia e isole minori. © OpenStreetMap contributors (ODbL), TINITALY 1.1 © INGV (CC BY 4.0)",
-      "versione": 1,
-      "file": "Sicilia_NavTreck_v1.mbtiles",
-      "byte": 41033728,
-      "sha256": "db6613c5c093b845fbcd5ceae6a0ed37bf540608a482dd536adb704c6fa7ccaf",
+      "descrizione": "Percorsi escursionistici e ciclabili con profilo, elementi del territorio, edifici di culto e quote (≈ 30 m) di Sicilia e isole minori. © OpenStreetMap contributors (ODbL), TINITALY 1.1 © INGV (CC BY 4.0)",
+      "versione": 2,
+      "file": "Sicilia_NavTreck_v2.mbtiles",
+      "byte": 41533440,
+      "sha256": "8c70773227b081233490498e7705ae41607fc8a8568c68f447593bf3597f1c91",
       "bounds": [
         11.8,
         35.4,
         15.75,
         38.9
       ],
-      "dati_osm": "2026-12-09T12:24Z",
+      "dati_osm": "2026-12-11T10:31Z",
       "url": [
-        "https://github.com/diebar78/NavTreck/raw/dati/Sicilia_NavTreck_v1.mbtiles",
-        "https://www.siciliafotografica.it/web/NavTrek/dati/Sicilia_NavTreck_v1.mbtiles"
+        "https://github.com/diebar78/NavTreck/raw/dati/Sicilia_NavTreck_v2.mbtiles",
+        "https://www.siciliafotografica.it/web/NavTrek/dati/Sicilia_NavTreck_v2.mbtiles"
       ]
     }
   ]
