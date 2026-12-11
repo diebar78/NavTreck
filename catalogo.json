@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-11",
   "app": {
-    "versionCode": 78,
-    "versionName": "0.15.9",
+    "versionCode": 79,
+    "versionName": "0.16.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Le chiese tornano grigie (solo l'edificio della chiesa, non l'isolato); torrenti intermittenti tratteggiati; controllo degli aggiornamenti più affidabile."
+    "novita": "Zoom fluido in città: il grigio delle chiese non si ricalcola più a ogni movimento della mappa e sarà disegnato dal pacchetto regionale Sicilia v2; torrenti intermittenti tratteggiati."
   },
   "pacchetti": [
     {
