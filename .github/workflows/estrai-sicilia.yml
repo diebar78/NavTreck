@@ -25,7 +25,7 @@ jobs:
 
       - name: Scarica l'estratto delle isole (Geofabrik)
         run: |
-          curl -fsSL -o isole.osm.pbf https://download.geofabrik.de/europe/italy/isole-latest.osm.pbf
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 30 --connect-timeout 30 -o isole.osm.pbf https://download.geofabrik.de/europe/italy/isole-latest.osm.pbf
           ls -l isole.osm.pbf
 
       - name: Ritaglia la Sicilia e le isole minori
