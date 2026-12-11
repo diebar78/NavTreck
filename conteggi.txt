@@ -1,0 +1,6 @@
+  Number of nodes: 444032
+  Number of ways: 19152
+  Number of relations: 1023
+  Number of nodes: 1717142
+  Number of ways: 417500
+  Number of relations: 0
