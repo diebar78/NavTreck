@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-11",
   "app": {
-    "versionCode": 79,
-    "versionName": "0.16.0",
+    "versionCode": 80,
+    "versionName": "0.16.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Zoom fluido in città: il grigio delle chiese non si ricalcola più a ogni movimento della mappa e sarà disegnato dal pacchetto regionale Sicilia v2; torrenti intermittenti tratteggiati."
+    "novita": "Traccia più fedele al percorso: le posizioni GPS anomale vengono scartate e le altre levigate; il pallino sulla mappa non salta più di chilometri (la posizione di rete si usa solo se il GPS tace)."
   },
   "pacchetti": [
     {
