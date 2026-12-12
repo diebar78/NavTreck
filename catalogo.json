@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-11",
   "app": {
-    "versionCode": 80,
-    "versionName": "0.16.1",
+    "versionCode": 81,
+    "versionName": "0.16.2",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Traccia più fedele al percorso: le posizioni GPS anomale vengono scartate e le altre levigate; il pallino sulla mappa non salta più di chilometri (la posizione di rete si usa solo se il GPS tace)."
+    "novita": "Correzione importante: a schermo spento la registrazione della traccia ora continua senza buchi. Le posizioni GPS anomale vengono scartate e il pallino sulla mappa non salta più."
   },
   "pacchetti": [
     {
