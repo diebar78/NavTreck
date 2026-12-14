@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-11",
+  "aggiornato": "2026-12-14",
   "app": {
-    "versionCode": 81,
-    "versionName": "0.16.2",
+    "versionCode": 82,
+    "versionName": "0.16.3",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Correzione importante: a schermo spento la registrazione della traccia ora continua senza buchi. Le posizioni GPS anomale vengono scartate e il pallino sulla mappa non salta più."
+    "novita": "Più negozi, bar e attività visibili in città. Ex chiese e monasteri con il loro simbolo e il nome (con il nuovo pacchetto Sicilia). Nuovo: «Aggiungi o correggi su OpenStreetMap» dalla scheda di un punto o di un luogo."
   },
   "pacchetti": [
     {
