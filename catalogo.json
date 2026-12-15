@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-15",
   "app": {
-    "versionCode": 82,
-    "versionName": "0.16.3",
+    "versionCode": 83,
+    "versionName": "0.17.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Più negozi, bar e attività visibili in città. Ex chiese e monasteri con il loro simbolo e il nome (con il nuovo pacchetto Sicilia). Nuovo: «Aggiungi o correggi su OpenStreetMap» dalla scheda di un punto o di un luogo."
+    "novita": "Alberi monumentali della Sicilia sulla mappa (327, dall'elenco ufficiale della Regione) con scheda completa: specie, dimensioni, località. Servono i dati Sicilia aggiornati."
   },
   "pacchetti": [
     {
