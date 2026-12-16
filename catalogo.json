@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-15",
+  "aggiornato": "2026-12-16",
   "app": {
-    "versionCode": 83,
-    "versionName": "0.17.0",
+    "versionCode": 84,
+    "versionName": "0.17.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Alberi monumentali della Sicilia sulla mappa (327, dall'elenco ufficiale della Regione) con scheda completa: specie, dimensioni, località. Servono i dati Sicilia aggiornati."
+    "novita": "Gli alberi monumentali sono POI come gli altri: preferiti, visitati, foto personale, meteo, Raggiungi e Waypoint. Nuova voce «Albero monumentale» nel filtro dei POI."
   },
   "pacchetti": [
     {
