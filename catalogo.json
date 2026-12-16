@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-16",
   "app": {
-    "versionCode": 85,
-    "versionName": "0.18.0",
+    "versionCode": 86,
+    "versionName": "0.19.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Siti di interesse geologico della Sicilia (338, dal Catalogo regionale dei Geositi): grotte, gole, crateri, falesie, miniere, con scheda, preferiti e visitati. Servono i dati Sicilia aggiornati."
+    "novita": "Nuovi POI «Elemento naturale» da OpenStreetMap: archi naturali, massi e rocce con nome, sorgenti termali, alberi notevoli, affioramenti e altri elementi geologici, con scheda, preferiti e visitati."
   },
   "pacchetti": [
     {
