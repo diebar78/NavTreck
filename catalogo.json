@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-16",
   "app": {
-    "versionCode": 84,
-    "versionName": "0.17.1",
+    "versionCode": 85,
+    "versionName": "0.18.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Gli alberi monumentali sono POI come gli altri: preferiti, visitati, foto personale, meteo, Raggiungi e Waypoint. Nuova voce «Albero monumentale» nel filtro dei POI."
+    "novita": "Siti di interesse geologico della Sicilia (338, dal Catalogo regionale dei Geositi): grotte, gole, crateri, falesie, miniere, con scheda, preferiti e visitati. Servono i dati Sicilia aggiornati."
   },
   "pacchetti": [
     {
