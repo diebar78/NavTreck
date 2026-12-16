@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-16",
   "app": {
-    "versionCode": 86,
-    "versionName": "0.19.0",
+    "versionCode": 87,
+    "versionName": "0.20.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Nuovi POI «Elemento naturale» da OpenStreetMap: archi naturali, massi e rocce con nome, sorgenti termali, alberi notevoli, affioramenti e altri elementi geologici, con scheda, preferiti e visitati."
+    "novita": "Geositi istituiti della Sicilia (109) con il decreto e, per 16 di essi, il perimetro e la fascia di rispetto sulla mappa; siti di interesse geologico aggiornati al 2026 (428). Servono i dati Sicilia aggiornati."
   },
   "pacchetti": [
     {
