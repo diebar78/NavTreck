@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-17",
+  "aggiornato": "2026-12-18",
   "app": {
-    "versionCode": 88,
-    "versionName": "0.21.0",
+    "versionCode": 89,
+    "versionName": "0.22.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Boschi vetusti della Sicilia (21): simbolo, perimetro sulla mappa e scheda con tipo di bosco e superficie, con preferiti e visitati; nuova voce «Bosco vetusto» nel filtro dei punti di interesse. Servono i dati Sicilia aggiornati (v7)."
+    "novita": "Siti archeologici della Sicilia come punti di interesse: toccando un rombo si apre la scheda con preferiti, visitati, foto e meteo, i dati della Regione e l'indicazione del vincolo (se il sito cade in un'area del piano paesaggistico o qual è la più vicina)."
   },
   "pacchetti": [
     {
