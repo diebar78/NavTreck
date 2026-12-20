@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-20",
   "app": {
-    "versionCode": 90,
-    "versionName": "0.23.0",
+    "versionCode": 91,
+    "versionName": "0.23.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Riconosci le vette con la fotocamera (menu ≡): linea dei crinali e nomi delle vette visibili, da allineare trascinando. Nuovo livello «Litologia (Sicilia)» con la Carta Litologica ISPRA. Nella gestione delle categorie «Chiudi» a sinistra e «Aggiungi» a destra."
+    "novita": "Vista delle vette: tutte le linee dei crinali e non solo l'orizzonte, funziona anche al chiuso con l'ultima posizione nota, etichette vicino alle vette, eclittica con i segni e il Sole."
   },
   "pacchetti": [
     {
