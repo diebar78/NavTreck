@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-20",
   "app": {
-    "versionCode": 91,
-    "versionName": "0.23.1",
+    "versionCode": 92,
+    "versionName": "0.23.2",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette: tutte le linee dei crinali e non solo l'orizzonte, funziona anche al chiuso con l'ultima posizione nota, etichette vicino alle vette, eclittica con i segni e il Sole."
+    "novita": "Vista delle vette: il profilo dei rilievi compare subito anche se OpenStreetMap è lento, comandi più compatti e bussola tridimensionale."
   },
   "pacchetti": [
     {
