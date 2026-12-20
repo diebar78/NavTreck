@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-20",
   "app": {
-    "versionCode": 92,
-    "versionName": "0.23.2",
+    "versionCode": 93,
+    "versionName": "0.23.3",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette: il profilo dei rilievi compare subito anche se OpenStreetMap è lento, comandi più compatti e bussola tridimensionale."
+    "novita": "Vista delle vette: etichette inclinate e ordinate, una sola per gruppo di cime vicine; linee dei rilievi più sottili e dettagliate."
   },
   "pacchetti": [
     {
