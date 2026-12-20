@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-18",
+  "aggiornato": "2026-12-20",
   "app": {
-    "versionCode": 89,
-    "versionName": "0.22.0",
+    "versionCode": 90,
+    "versionName": "0.23.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Siti archeologici della Sicilia come punti di interesse: toccando un rombo si apre la scheda con preferiti, visitati, foto e meteo, i dati della Regione e l'indicazione del vincolo (se il sito cade in un'area del piano paesaggistico o qual è la più vicina)."
+    "novita": "Riconosci le vette con la fotocamera (menu ≡): linea dei crinali e nomi delle vette visibili, da allineare trascinando. Nuovo livello «Litologia (Sicilia)» con la Carta Litologica ISPRA. Nella gestione delle categorie «Chiudi» a sinistra e «Aggiungi» a destra."
   },
   "pacchetti": [
     {
