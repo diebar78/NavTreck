@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-20",
+  "aggiornato": "2026-12-21",
   "app": {
-    "versionCode": 93,
-    "versionName": "0.23.3",
+    "versionCode": 94,
+    "versionName": "0.24.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette: etichette inclinate e ordinate, una sola per gruppo di cime vicine; linee dei rilievi più sottili e dettagliate."
+    "novita": "Vista delle vette: allineamento automatico dei rilievi con l'immagine della fotocamera (pulsante «Auto»), archi del Sole e punti di alba e tramonto ai solstizi e all'equinozio sull'orizzonte reale."
   },
   "pacchetti": [
     {
