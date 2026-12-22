@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-22",
   "app": {
-    "versionCode": 95,
-    "versionName": "0.24.1",
+    "versionCode": 96,
+    "versionName": "0.25.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette: l'allineamento automatico usa anche il Sole quando è inquadrato, utile pure con l'orizzonte piatto."
+    "novita": "Vista delle vette: sfera celeste con le stelle principali, costellazioni, Luna e lunastizi; scelta dell'epoca (dal Paleolitico al Basso medioevo) con precessione, moto proprio e obliquità; ora del cielo regolabile; schermata riordinata con il pannello Opzioni; pulsante sulla mappa sotto la scelta delle mappe."
   },
   "pacchetti": [
     {
