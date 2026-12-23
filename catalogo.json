@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-22",
+  "aggiornato": "2026-12-23",
   "app": {
-    "versionCode": 96,
-    "versionName": "0.25.0",
+    "versionCode": 97,
+    "versionName": "0.26.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette: sfera celeste con le stelle principali, costellazioni, Luna e lunastizi; scelta dell'epoca (dal Paleolitico al Basso medioevo) con precessione, moto proprio e obliquità; ora del cielo regolabile; schermata riordinata con il pannello Opzioni; pulsante sulla mappa sotto la scelta delle mappe."
+    "novita": "Direttrici astronomiche sulla mappa da waypoint, POI e punti toccati (alba e tramonto a solstizi, equinozio e lunastizi fino al rilievo dell'orizzonte reale, per oggi o un'epoca del passato, salvata nel waypoint); panorama virtuale delle vette e del cielo da un punto; cursori di ora e giorno nella vista delle vette."
   },
   "pacchetti": [
     {
