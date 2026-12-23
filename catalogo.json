@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-23",
   "app": {
-    "versionCode": 102,
-    "versionName": "0.29.0",
+    "versionCode": 103,
+    "versionName": "0.29.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Direttrici astronomiche: scheda riducibile con un tocco, «Indietro» alla scheda del punto, tocco su una cima per centrarla; nel panorama le cime allineate hanno un colore diverso; tolleranza in gradi regolabile in Impostazioni."
+    "novita": "Correzione: le cime coperte da altri rilievi non compaiono più sulle direttrici né come visibili nella vista delle vette. Orizzonte lontano, albe e tramonti calcolati con più precisione."
   },
   "pacchetti": [
     {
