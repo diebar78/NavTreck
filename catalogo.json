@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-23",
   "app": {
-    "versionCode": 98,
-    "versionName": "0.26.1",
+    "versionCode": 99,
+    "versionName": "0.26.2",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette più leggibile: nomi delle cime tutti, solo al centro o nessuno, senza sfondo bianco nel panorama; waypoint e tracce visibili sulla mappa proiettati anche nella vista; pulsanti in colonna e bussola di nuovo grande."
+    "novita": "Vista delle vette: pulsanti in basso a sinistra sopra la bussola, il cielo resta libero. Dalla 0.26.1: nomi delle cime tutti, solo al centro o nessuno; waypoint e tracce della mappa proiettati nella vista."
   },
   "pacchetti": [
     {
