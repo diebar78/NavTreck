@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-23",
   "app": {
-    "versionCode": 100,
-    "versionName": "0.27.0",
+    "versionCode": 101,
+    "versionName": "0.28.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Direttrici astronomiche: le cime visibili e i waypoint attivi vicini a una direttrice sono segnati sulla linea con il nome ed elencati nella scheda. Nuova epoca Paleolitico medio (50.000 a.C.); epoche in ordine dalla più recente."
+    "novita": "Vista delle vette: la fotocamera si può spegnere per una simulazione sul posto; il cielo simulato cambia colore con l'ora scelta (notte, crepuscolo, alba, giorno azzurro) e scritte, linee e stelle si adattano per restare leggibili."
   },
   "pacchetti": [
     {
