@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-23",
   "app": {
-    "versionCode": 99,
-    "versionName": "0.26.2",
+    "versionCode": 100,
+    "versionName": "0.27.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette: pulsanti in basso a sinistra sopra la bussola, il cielo resta libero. Dalla 0.26.1: nomi delle cime tutti, solo al centro o nessuno; waypoint e tracce della mappa proiettati nella vista."
+    "novita": "Direttrici astronomiche: le cime visibili e i waypoint attivi vicini a una direttrice sono segnati sulla linea con il nome ed elencati nella scheda. Nuova epoca Paleolitico medio (50.000 a.C.); epoche in ordine dalla più recente."
   },
   "pacchetti": [
     {
