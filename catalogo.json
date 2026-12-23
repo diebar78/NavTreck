@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-23",
   "app": {
-    "versionCode": 97,
-    "versionName": "0.26.0",
+    "versionCode": 98,
+    "versionName": "0.26.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Direttrici astronomiche sulla mappa da waypoint, POI e punti toccati (alba e tramonto a solstizi, equinozio e lunastizi fino al rilievo dell'orizzonte reale, per oggi o un'epoca del passato, salvata nel waypoint); panorama virtuale delle vette e del cielo da un punto; cursori di ora e giorno nella vista delle vette."
+    "novita": "Vista delle vette più leggibile: nomi delle cime tutti, solo al centro o nessuno, senza sfondo bianco nel panorama; waypoint e tracce visibili sulla mappa proiettati anche nella vista; pulsanti in colonna e bussola di nuovo grande."
   },
   "pacchetti": [
     {
