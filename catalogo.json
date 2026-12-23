@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-23",
   "app": {
-    "versionCode": 101,
-    "versionName": "0.28.0",
+    "versionCode": 102,
+    "versionName": "0.29.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette: la fotocamera si può spegnere per una simulazione sul posto; il cielo simulato cambia colore con l'ora scelta (notte, crepuscolo, alba, giorno azzurro) e scritte, linee e stelle si adattano per restare leggibili."
+    "novita": "Direttrici astronomiche: scheda riducibile con un tocco, «Indietro» alla scheda del punto, tocco su una cima per centrarla; nel panorama le cime allineate hanno un colore diverso; tolleranza in gradi regolabile in Impostazioni."
   },
   "pacchetti": [
     {
