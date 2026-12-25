@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 104,
-    "versionName": "0.30.0",
+    "versionCode": 105,
+    "versionName": "0.30.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vista delle vette molto più veloce (il calcolo dei rilievi e delle cime è quasi immediato); bussola più precisa con il sensore di orientamento di Google; le correzioni vecchie non vengono più riapplicate; dopo l'aggancio le linee restano ferme mentre ci si gira."
+    "novita": "Vista delle vette: zoom della fotocamera insieme alle linee, con pulsante a passi (1×, 2×, 3×, 5×, 8×); nomi delle cime più snelli; aggancio sul Sole più sicuro dietro le nuvole. Dalla 0.30.0: calcolo quasi immediato, bussola più precisa, linee ferme dopo l'aggancio."
   },
   "pacchetti": [
     {
