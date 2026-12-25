@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 107,
-    "versionName": "0.31.0",
+    "versionCode": 108,
+    "versionName": "0.32.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vette: nuovo aggancio automatico sul crinale. L'app riconosce la forma dei rilievi nell'immagine, corregge direzione, altezza e inclinazione e poi segue il giroscopio, senza più dipendere dagli errori della bussola. Inquadra i rilievi lontani e girati piano."
+    "novita": "Vette e cielo: croce sul polo celeste in ogni epoca; informazioni su cime, waypoint e stelle in un riquadro piccolo e trasparente sopra la bussola, che non copre più il panorama. Dalla 0.31.0: aggancio automatico sulla forma del crinale."
   },
   "pacchetti": [
     {
