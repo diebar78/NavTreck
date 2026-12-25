@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-23",
+  "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 103,
-    "versionName": "0.29.1",
+    "versionCode": 104,
+    "versionName": "0.30.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Correzione: le cime coperte da altri rilievi non compaiono più sulle direttrici né come visibili nella vista delle vette. Orizzonte lontano, albe e tramonti calcolati con più precisione."
+    "novita": "Vista delle vette molto più veloce (il calcolo dei rilievi e delle cime è quasi immediato); bussola più precisa con il sensore di orientamento di Google; le correzioni vecchie non vengono più riapplicate; dopo l'aggancio le linee restano ferme mentre ci si gira."
   },
   "pacchetti": [
     {
