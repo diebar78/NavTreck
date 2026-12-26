@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 108,
-    "versionName": "0.32.0",
+    "versionCode": 109,
+    "versionName": "0.32.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vette e cielo: croce sul polo celeste in ogni epoca; informazioni su cime, waypoint e stelle in un riquadro piccolo e trasparente sopra la bussola, che non copre più il panorama. Dalla 0.31.0: aggancio automatico sulla forma del crinale."
+    "novita": "Vette: l'aggancio sul crinale funziona anche con cielo più scuro delle montagne; linee non più inclinate rispetto al terreno; avviso se la posizione GPS è vecchia o imprecisa. Dalla 0.32.0: croce sul polo celeste e informazioni in un riquadro piccolo e trasparente."
   },
   "pacchetti": [
     {
