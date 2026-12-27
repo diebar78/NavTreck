@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 110,
-    "versionName": "0.32.2",
+    "versionCode": 112,
+    "versionName": "0.34.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Vette: il panorama segue la posizione anche per piccoli spostamenti (15 m), importante con i rilievi vicini. Dalla 0.32.1: aggancio sul crinale anche con cielo più scuro delle montagne, linee non più inclinate, avviso se la posizione GPS è vecchia o imprecisa."
+    "novita": "Tracce: la registrazione a piedi si sospende se sali in auto; taglio e unione delle tracce; inizio e fine sulla mappa; tocca una traccia per la sua scheda; conferma per pausa e fine. POI e waypoint: ritaglio delle foto, pulsanti riordinati, contorno verde per i visitati e giallo per i preferiti, conferma prima di toglierli."
   },
   "pacchetti": [
     {
