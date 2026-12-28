@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 114,
-    "versionName": "0.34.2",
+    "versionCode": 115,
+    "versionName": "0.34.3",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Il contorno verde o giallo dei POI visitati e preferiti resta centrato a ogni zoom ed è visibile finché lo è il simbolo. Dalla 0.34.1: scheda della traccia con punto del profilo sulla mappa e waypoint sul profilo."
+    "novita": "Corretta la quota dei primi punti della traccia, che poteva risultare circa 40 m troppo alta: si sistemano da sole anche le tracce già salvate. Dalla 0.34.2: contorni dei POI visitati e preferiti sempre centrati e visibili quanto il simbolo."
   },
   "pacchetti": [
     {
