@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 116,
-    "versionName": "0.35.0",
+    "versionCode": 117,
+    "versionName": "0.35.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Tara le quote: corregge la deriva della quota GPS con il modello del terreno, con anteprima. Pulizia della traccia molto più prudente: toglie solo i salti del GPS e i gomitoli delle soste, senza spostare il percorso. Invio a un amico senza testo. Dalla 0.34.3: corretta la quota dei primi punti."
+    "novita": "«Pulisci» semplifica anche le giravolte del GPS dentro gli edifici, senza perdere i luoghi visitati; ogni intervento si può escludere. Dalla 0.35.0: taratura delle quote con il modello del terreno, pulizia prudente della traccia, invio a un amico senza testo."
   },
   "pacchetti": [
     {
