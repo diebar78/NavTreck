@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 113,
-    "versionName": "0.34.1",
+    "versionCode": 114,
+    "versionName": "0.34.2",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Scheda della traccia: inquadratura centrata, punto del profilo anche sulla mappa, waypoint sul profilo, scorrimento senza blocchi né salti, mostra o nascondi dalla scheda completa. Segnaposto con macchina fotografica per i waypoint con foto. Dalla 0.34.0: sospensione in auto, taglio e unione delle tracce, contorni dei POI visitati e preferiti."
+    "novita": "Il contorno verde o giallo dei POI visitati e preferiti resta centrato a ogni zoom ed è visibile finché lo è il simbolo. Dalla 0.34.1: scheda della traccia con punto del profilo sulla mappa e waypoint sul profilo."
   },
   "pacchetti": [
     {
