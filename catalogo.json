@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 115,
-    "versionName": "0.34.3",
+    "versionCode": 116,
+    "versionName": "0.35.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Corretta la quota dei primi punti della traccia, che poteva risultare circa 40 m troppo alta: si sistemano da sole anche le tracce già salvate. Dalla 0.34.2: contorni dei POI visitati e preferiti sempre centrati e visibili quanto il simbolo."
+    "novita": "Tara le quote: corregge la deriva della quota GPS con il modello del terreno, con anteprima. Pulizia della traccia molto più prudente: toglie solo i salti del GPS e i gomitoli delle soste, senza spostare il percorso. Invio a un amico senza testo. Dalla 0.34.3: corretta la quota dei primi punti."
   },
   "pacchetti": [
     {
