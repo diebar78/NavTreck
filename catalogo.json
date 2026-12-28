@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 117,
-    "versionName": "0.35.1",
+    "versionCode": 118,
+    "versionName": "0.35.2",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "«Pulisci» semplifica anche le giravolte del GPS dentro gli edifici, senza perdere i luoghi visitati; ogni intervento si può escludere. Dalla 0.35.0: taratura delle quote con il modello del terreno, pulizia prudente della traccia, invio a un amico senza testo."
+    "novita": "«Pulisci» toglie anche i piccoli nodi del GPS accanto alle soste. Dalla 0.35.0: giravolte dentro gli edifici semplificate, interventi escludibili uno a uno, taratura delle quote con il modello del terreno, invio a un amico senza testo."
   },
   "pacchetti": [
     {
