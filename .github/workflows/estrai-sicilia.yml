@@ -25,7 +25,16 @@ jobs:
 
       - name: Scarica l'estratto delle isole (Geofabrik)
         run: |
-          curl -fsSL --retry 5 --retry-all-errors --retry-delay 30 --connect-timeout 30 -o isole.osm.pbf https://download.geofabrik.de/europe/italy/isole-latest.osm.pbf
+          # Geofabrik a volte rifiuta la connessione per qualche minuto: più tentativi, poi l'estratto di OpenStreetMap France
+          for giro in 1 2 3 4 5 6; do
+            for url in https://download.geofabrik.de/europe/italy/isole-latest.osm.pbf \
+                       https://download.openstreetmap.fr/extracts/europe/italy/sicilia-latest.osm.pbf; do
+              echo "tentativo $giro: $url"
+              if curl -fsSL --connect-timeout 30 --max-time 900 -o isole.osm.pbf "$url" && osmium fileinfo isole.osm.pbf; then break 2; fi
+              rm -f isole.osm.pbf
+            done
+            sleep 120
+          done
           ls -l isole.osm.pbf
 
       - name: Ritaglia la Sicilia e le isole minori
