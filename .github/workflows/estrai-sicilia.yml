@@ -1,6 +1,6 @@
 # Estrae da OpenStreetMap (Geofabrik, «isole») i dati della Sicilia usati dal pacchetto regionale di NavTreck:
 # percorsi escursionistici e ciclabili con le loro vie, ed elementi del territorio (pareti, linee elettriche,
-# guadi, muri, condotte…) ed edifici di culto. I file grezzi vanno nel ramo «grezzi»; il pacchetto finale si costruisce a parte.
+# guadi, muri, condotte…), edifici di culto e luoghi (punti di interesse, vette, località). I file grezzi vanno nel ramo «grezzi»; il pacchetto finale si costruisce a parte.
 # Dati © OpenStreetMap contributors, licenza ODbL.
 name: Estrai dati Sicilia
 
@@ -53,9 +53,19 @@ jobs:
             nwr/amenity=place_of_worship \
             wr/building=church,cathedral,chapel,basilica,mosque,synagogue,temple,shrine,monastery,convent \
             -o out/culto.osm.pbf
+          # luoghi per la ricerca e la mappa senza rete (pacchetto v8): punti di interesse, vette, località, contrade, corsi d'acqua
+          osmium tags-filter sicilia.osm.pbf \
+            nwr/place nwr/tourism nwr/historic nwr/geological nwr/information=guidepost \
+            nwr/natural=peak,volcano,spring,cave_entrance,waterfall,arch,hot_spring,geyser,fumarole,gorge,rock,stone,tree,sinkhole,cape,bay,beach,valley,saddle,wood,water \
+            nwr/waterway=waterfall,river,stream \
+            nwr/leisure=park,nature_reserve,garden,stadium,sports_centre \
+            nwr/amenity=shelter,drinking_water,fountain,townhall,hospital,clinic,pharmacy,police,fire_station,post_office,library,theatre,cinema,university,school,college,marketplace,fuel,bus_station,ferry_terminal,monastery,arts_centre,community_centre,courthouse,restaurant,cafe,bar,fast_food,bank,ranger_station \
+            nwr/railway=station,halt nwr/aeroway=aerodrome \
+            -o out/luoghi.osm.pbf
           osmium fileinfo -e out/culto.osm.pbf | grep -E "Number of (nodes|ways|relations)" | sed 's/^/culto: /' | tee -a out/conteggi.txt
           osmium fileinfo -e out/percorsi.osm.pbf | grep -E "Number of (nodes|ways|relations)" | tee out/conteggi.txt
           osmium fileinfo -e out/terreno.osm.pbf | grep -E "Number of (nodes|ways|relations)" | tee -a out/conteggi.txt
+          osmium fileinfo -e out/luoghi.osm.pbf | grep -E "Number of (nodes|ways|relations)" | sed 's/^/luoghi: /' | tee -a out/conteggi.txt
           date -u +%Y-%m-%dT%H:%MZ > out/estratto.txt
           ls -l out
 
