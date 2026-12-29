@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 120,
-    "versionName": "0.36.0",
+    "versionCode": 121,
+    "versionName": "0.36.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Ricerca rifatta: anche senza rete trova alberi monumentali, geositi, boschi vetusti, percorsi, chiese, siti archeologici e tutti i POI scaricati, per nome, tipo o comune, dal più vicino. Filtri, ricerche recenti e scheda completa del risultato."
+    "novita": "Ricerca pronta subito, senza indicizzazione sul telefono. Ogni punto ha ora i tag di comune e provincia: «castello Mussomeli» trova il Castello Manfredonico. Si cercano anche i 391 comuni della Sicilia, senza rete."
   },
   "pacchetti": [
     {
