@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2026-12-25",
   "app": {
-    "versionCode": 119,
-    "versionName": "0.35.3",
+    "versionCode": 120,
+    "versionName": "0.36.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "«Pulisci» toglie per intero le derive del GPS, senza lasciare punte fuori dal percorso. Dalla 0.35.0: giravolte negli edifici e nodi delle soste semplificati, interventi escludibili uno a uno, taratura delle quote con il modello del terreno, invio a un amico senza testo."
+    "novita": "Ricerca rifatta: anche senza rete trova alberi monumentali, geositi, boschi vetusti, percorsi, chiese, siti archeologici e tutti i POI scaricati, per nome, tipo o comune, dal più vicino. Filtri, ricerche recenti e scheda completa del risultato."
   },
   "pacchetti": [
     {
