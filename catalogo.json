@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-25",
+  "aggiornato": "2026-12-31",
   "app": {
-    "versionCode": 122,
-    "versionName": "0.37.0",
+    "versionCode": 123,
+    "versionName": "0.38.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Con il nuovo pacchetto Sicilia (da aggiornare in Impostazioni) la ricerca trova senza rete quasi 60.000 luoghi: castelli, grotte, sorgenti, vette, contrade, spiagge, ristoranti e servizi di tutta l'isola, per nome, tipo o comune. Anche i punti di interesse sulla mappa sono già sul telefono."
+    "novita": "Mappa vettoriale notturna: nel pannello delle mappe scegli Giorno, Notte o Automatico, che segue il Sole nel punto in cui ti trovi. Fondo scuro con sentieri, curve di livello e nomi in chiaro, anche per le zone già scaricate."
   },
   "pacchetti": [
     {
