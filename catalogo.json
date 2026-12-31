@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "aggiornato": "2026-12-31",
+  "aggiornato": "2027-01-01",
   "app": {
-    "versionCode": 123,
-    "versionName": "0.38.0",
+    "versionCode": 124,
+    "versionName": "0.39.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Mappa vettoriale notturna: nel pannello delle mappe scegli Giorno, Notte o Automatico, che segue il Sole nel punto in cui ti trovi. Fondo scuro con sentieri, curve di livello e nomi in chiaro, anche per le zone già scaricate."
+    "novita": "Nuovo livello «Cielo notturno» per la Sicilia: quanto è buio il cielo in ogni luogo, sulla mappa e nella scheda di ogni punto, anche senza rete. Dati dell'atlante di David Lorenz, con il suo permesso. Dalla 0.38: mappa vettoriale notturna."
   },
   "pacchetti": [
     {

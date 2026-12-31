@@ -43,5 +43,7 @@ Il file [`catalogo.json`](catalogo.json) elenca l'ultima versione dell'app e i p
 
 Dati cartografici © OpenStreetMap contributors (ODbL) · mappe OpenFreeMap, OpenTopoMap, IGM, Esri ·
 quote e meteo Open-Meteo / Copernicus · geologia, frane, habitat © ISPRA (CC BY 4.0) · archeologia © Regione Siciliana (SITR) ·
-aree protette © Ministero dell'Ambiente · curve di livello da TINITALY 1.1 © INGV (CC BY 4.0).
+aree protette © Ministero dell'Ambiente · curve di livello da TINITALY 1.1 © INGV (CC BY 4.0) ·
+brillanza del cielo notturno (Sicilia, dati satellitari 2025) da [Light Pollution Atlas](https://djlorenz.github.io/astronomy/lp/) di David Lorenz,
+usata con il permesso dell'autore: valori di un modello, non misure.
 L'elenco completo è nell'app, alla pagina Informazioni.
