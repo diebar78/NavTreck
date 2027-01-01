@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2027-01-01",
   "app": {
-    "versionCode": 125,
-    "versionName": "0.40.0",
+    "versionCode": 126,
+    "versionName": "0.40.1",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Mappa più fluida negli spostamenti e nello zoom: app ottimizzata da Android, meno lavoro mentre la mappa si muove, frequenza massima dello schermo. Nel pannello delle mappe c'è una «Prova di fluidità» da inviare se restano scatti."
+    "novita": "Mappa più fluida negli spostamenti e nello zoom, ora anche nei centri abitati: nomi delle vie e quote meno ripetuti. La «Prova di fluidità» nel pannello delle mappe distingue le famiglie di scritte."
   },
   "pacchetti": [
     {
