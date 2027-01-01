@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2027-01-01",
   "app": {
-    "versionCode": 126,
-    "versionName": "0.40.1",
+    "versionCode": 127,
+    "versionName": "0.40.2",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Mappa più fluida negli spostamenti e nello zoom, ora anche nei centri abitati: nomi delle vie e quote meno ripetuti. La «Prova di fluidità» nel pannello delle mappe distingue le famiglie di scritte."
+    "novita": "Mappa più fluida nei centri abitati: i nomi dei negozi minori compaiono da zoom 17 e 18, le icone restano da 16. Toccando un'icona si apre la scheda con il nome."
   },
   "pacchetti": [
     {
