@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2027-01-01",
   "app": {
-    "versionCode": 128,
-    "versionName": "0.40.3",
+    "versionCode": 129,
+    "versionName": "0.40.4",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Mappa più fluida anche a ingrandimento massimo: numeri civici e nomi dei negozi si preparano solo attorno allo schermo, non per tutto il paese."
+    "novita": "Nella versione scura pulsanti, ricerca, bussola e scala si distinguono bene dalla mappa. Corretti i numeri civici che mancavano in una parte dello schermo."
   },
   "pacchetti": [
     {
