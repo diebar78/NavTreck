@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2027-01-01",
   "app": {
-    "versionCode": 124,
-    "versionName": "0.39.0",
+    "versionCode": 125,
+    "versionName": "0.40.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Nuovo livello «Cielo notturno» per la Sicilia: quanto è buio il cielo in ogni luogo, sulla mappa e nella scheda di ogni punto, anche senza rete. Dati dell'atlante di David Lorenz, con il suo permesso. Dalla 0.38: mappa vettoriale notturna."
+    "novita": "Mappa più fluida negli spostamenti e nello zoom: app ottimizzata da Android, meno lavoro mentre la mappa si muove, frequenza massima dello schermo. Nel pannello delle mappe c'è una «Prova di fluidità» da inviare se restano scatti."
   },
   "pacchetti": [
     {
