@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2027-01-01",
   "app": {
-    "versionCode": 130,
-    "versionName": "0.40.5",
+    "versionCode": 131,
+    "versionName": "0.40.6",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Numeri civici di nuovo completi a forte ingrandimento, senza perdere fluidità. Nella versione scura pulsanti, ricerca, bussola e scala si distinguono bene dalla mappa."
+    "novita": "Numeri civici di nuovo completi a forte ingrandimento (nelle versioni da 0.40.3 a 0.40.5 ne comparivano pochi). Nella versione scura pulsanti, ricerca, bussola e scala si distinguono bene dalla mappa."
   },
   "pacchetti": [
     {
