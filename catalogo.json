@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2027-01-02",
   "app": {
-    "versionCode": 133,
-    "versionName": "0.41.0",
+    "versionCode": 134,
+    "versionName": "0.42.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Durante la registrazione la quota mostrata è corretta con il modello del terreno (Sicilia). Toccandola si vede anche il valore del GPS. I punti della traccia restano quelli originali."
+    "novita": "Foto con i nomi delle vette: il nuovo pulsante di scatto nella vista delle vette salva la foto come waypoint o la condivide, ingrandita sulla cima che vuoi. Durante la registrazione la quota mostrata è corretta con il modello del terreno."
   },
   "pacchetti": [
     {
