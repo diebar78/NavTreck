@@ -2,13 +2,13 @@
   "formato": 1,
   "aggiornato": "2027-01-02",
   "app": {
-    "versionCode": 132,
-    "versionName": "0.40.7",
+    "versionCode": 133,
+    "versionName": "0.41.0",
     "minSdk": 26,
     "url": [
       "https://github.com/diebar78/NavTreck/raw/app/NavTreck.apk"
     ],
-    "novita": "Mappa più fluida, numeri civici di nuovo completi, comandi ben visibili nella versione scura. Tolta la prova di fluidità dal pannello delle mappe."
+    "novita": "Durante la registrazione la quota mostrata è corretta con il modello del terreno (Sicilia). Toccandola si vede anche il valore del GPS. I punti della traccia restano quelli originali."
   },
   "pacchetti": [
     {
