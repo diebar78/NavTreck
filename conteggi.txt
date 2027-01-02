@@ -1,0 +1,9 @@
+  Number of nodes: 444235
+  Number of ways: 19160
+  Number of relations: 1026
+  Number of nodes: 1718557
+  Number of ways: 417738
+  Number of relations: 0
+luoghi:   Number of nodes: 1550700
+luoghi:   Number of ways: 72836
+luoghi:   Number of relations: 957
